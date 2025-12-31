@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Iris Flower Prediction App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Iris Flower Prediction</h1>
+
+        <p class="description">
+            This app predicts the species of an <strong>Iris flower</strong> 
+            (<em>Setosa</em>, <em>Versicolor</em>, <em>Virginica</em>) 
+            using a trained <strong>Decision Tree or Logistic Regression model</strong>. 
+            Please enter the measurements below.
+        </p>
+
+        <form id="predictForm">
+            <div class="form-group">
+                <label>Sepal Length (cm)</label>
+                <input type="number" id="sepal_length" step="any" placeholder="e.g., 4.0 – 8.0">
+                <small>Length of the sepal. Typical range: 4 – 8 cm</small>
+            </div>
+
+            <div class="form-group">
+                <label>Sepal Width (cm)</label>
+                <input type="number" id="sepal_width" step="any" placeholder="e.g., 2.0 – 4.5">
+                <small>Width of the sepal. Typical range: 2 – 4.5 cm</small>
+            </div>
+
+            <div class="form-group">
+                <label>Petal Length (cm)</label>
+                <input type="number" id="petal_length" step="any" placeholder="e.g., 1.0 – 7.0">
+                <small>Length of the petal. Typical range: 1 – 7 cm</small>
+            </div>
+
+            <div class="form-group">
+                <label>Petal Width (cm)</label>
+                <input type="number" id="petal_width" step="any" placeholder="e.g., 0.1 – 2.5">
+                <small>Width of the petal. Typical range: 0.1 – 2.5 cm</small>
+            </div>
+
+            <button type="submit" class="predict-btn">Predict</button>
+        </form>
+
+        <h2 id="result" class="result"></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
